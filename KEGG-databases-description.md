@@ -29,7 +29,7 @@ Each KEGG module is defined by a logical expression of the involved KEGG ortholo
 1. **K00640**
 2. **K01738|K12339|K13034|K17069** 
 
-_Note that the pipe (_|_) denotes an OR operation._
+_Note that the pipe_ (|) _denotes an OR operation._
 
 The block-based definition of modules facilitates the evaluation of whether a genome contains a given module by assessing each module block. Here, we define the _module completeness fraction_ (_mcf_) for each module, which is calculated as the number of fully complete blocks divided by the total number of blocks. A genome with a complete gene set would result in a _mcf_ of 1. 
 
