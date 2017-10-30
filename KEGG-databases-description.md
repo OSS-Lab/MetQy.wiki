@@ -24,11 +24,10 @@ There are four types of modules:
 Examples of modules are those for the TCA cycle, nitrogen assimilation or methane oxidation.
 
 ### KEGG module definition
-Each KEGG module is defined by a logical expression of the involved KEGG orthologs. For example, the cysteine biosynthesis module ([M00021](www.genome.jp/kegg-bin/show_module?map=M00021)) has two blocks and is composed of the genes:
+Each KEGG module is defined by a logical expression of the involved KEGG orthologs. For example, the cysteine biosynthesis module ([M00021](www.genome.jp/kegg-bin/show_module?map=M00021)) has two blocks, each composed of the following genes:
 
-**K00640**
-
-**K01738 OR K12339 OR K13034 OR K17069** 
+1. **K00640**
+2. **K01738 OR K12339 OR K13034 OR K17069** 
 
 The block-based definition of modules facilitates the evaluation of whether a genome contains a given module by assessing each module block. Here, we define the _module completeness fraction_ (_mcf_) for each module, which is calculated as the number of fully complete blocks divided by the total number of blocks. A genome with a complete gene set would result in a _mcf_ of 1. 
 
