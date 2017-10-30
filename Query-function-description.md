@@ -1,5 +1,4 @@
-# Metabolic query functions
-The _query_ family of functions allow the user to query the KEGG data structures in a systematic (and automated) way. These functions rely on built--in formatted KEGG data (downloaded in July 2017) that is not directly accessible by the user, but feature optional arguments that allow users to provide up--to--date data (by using the _parsing_ functions on KEGG FTP data) or their own data structures. Within user--provided data, advanced users can also define and evaluate custom--made KEGG-style modules. Additional query functions can be readily developed by the users, allowing expansion of MetQy.
+The _query_ family of functions allow the user to query the KEGG data structures in a systematic (and automated) way. These functions rely on built-in formatted KEGG data (downloaded in July 2017) that is not directly accessible by the user, but feature optional arguments that allow users to provide up-to-date data (by using the _parsing_ functions on KEGG FTP data) or their own data structures. Within user-provided data, advanced users can also define and evaluate custom--made KEGG-style modules. Additional query functions can be readily developed by the users, allowing expansion of MetQy.
 MetQy features five query functions for key functional analyses:
 
 ## _query_genomes_to_modules_
