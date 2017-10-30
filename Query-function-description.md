@@ -14,7 +14,7 @@ Finally, as EC numbers are widely used in systems biology, we used the KEGG orth
 _query_module_to_genomes_ determines the KEGG genome(s) that have user-specified module(s) that are complete above a mcf threshold (defaults to 1, i.e. complete). The output is a matrix with the module ID(s) (columns) and KEGG genome T number(s) (rows) containing the corresponding mfc.
 
 ## _query_genes_to_modules_
-_query_gene_to_modules_determines those KEGG modules that feature specific user-specified gene(s). The output is a data frame containing the modules (and their description) that contain the specified gene. 
+_query_gene_to_modules_ determines those KEGG modules that feature specific user-specified gene(s). The output is a data frame containing the modules (and their description) that contain the specified gene. 
 
 ## _query_genes_to_genomes_
 _query_genes_to_genomes_ determines which KEGG genomes contain user-specified gene(s). The output is a binary matrix showing the presence/absence of each of the user-specified gene(s) (in rows) against the user-specified genome(s)
