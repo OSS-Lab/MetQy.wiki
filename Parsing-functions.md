@@ -3,7 +3,7 @@ The _parsing_ functions allow users with current KEGG FTP access to increase the
 MetQy features two generic parsing functions that deal with the two main KEGG file types: files without extension (_parseKEGG_file_) and _.list_ files (_parseKEGG_file.list_). MetQy also contains file-specific functions that use these. 
 
 # _parseKEGG_file.list_
-\emph{parseKEGG\_file.list} transforms the relationship between two KEGG database entries in form of a binary matrix. 
+_parseKEGG_file.list_ transforms the relationship between two KEGG database entries in form of a binary matrix. 
 For example, the mapping between K numbers and EC numbers is contained in the _ko_enzyme.list_ file and shows which K numbers correspond to which EC numbers. 
 
 ## Database specific function
