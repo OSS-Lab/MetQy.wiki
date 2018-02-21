@@ -20,3 +20,9 @@ https://www.biorxiv.org/content/early/2017/11/16/215525
 
 ### Commercial use
 MetQy is a free software for academic purposes. If interested in commercial  use, please read the LICENCE and contact [Warwick Ventures](mailto:ventures@warwick.ac.uk)
+
+## Please visit our wiki pages
+[About MetQy, installation and examples](https://github.com/OSS-Lab/MetQy/wiki/About-MetQy,-installation-and-examples)
+
+[MetQy functions - Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
+
