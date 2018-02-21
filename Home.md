@@ -8,7 +8,7 @@ There are pages describing the relevant KEGG databases for this package, as well
 * Analysis
 * Visualization
 
-Remember to look at <https://github.com/OSS-Lab/MetQy/blob/master/MetQy%20documentation.pdf> for more detail information about the package documentation. 
+Remember to look at [MetQy documentation (pdf)](https://github.com/OSS-Lab/MetQy/blob/master/MetQy%20documentation.pdf) for more detail information about the package documentation. 
 
 ### CITE US
 Please cite:
