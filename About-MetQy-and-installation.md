@@ -47,46 +47,10 @@ There are two ways of installing the package:
     library(MetQy)
     ```
  
-## Example of use
-
-The function `query_genomes_to_modules` takes as input a genome of set of genes making up a genome and returns the module completeness fraction (_mcf_) (proportion of module 'blocks' contained in the genome(s)) of specified KEGG module for each genome (see https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description). These genomes can be expressed as either:
-
-* KEGG genome identifier (T number or 3-4 letter code, e.g. 'T0001' or 'eco')
-* Organism name (e.g. 'Escherichia coli')
-* a list of KEGG ortholog IDs (e.g. 'K00001')
-* a list of Enzyme Commisson (EC) numbers (e.g. '1.1.1.1')
-
-The last two options allow the user to provide their own [meta]genome as determine by the genes or enzymes provided.
-
-Assuming you have a data file with a list of organisms and KEGG orthologs of the following form:
-
-    organism_ID,genes
-    ORG1,K00001;K00002;K00005;K19234 ...
-    ORG2,K00002;K00003;K00004;K10023 ...
-    ...
-    
-    genome_table = read.table(filename, stringsAsFactors=FALSE, header=TRUE)
-    
-Alternatively, the package has inbuilt data examples to provide users with examples:
-    
-    # Format compatible with query functions:
-    data(data_example_multi_ECs_KOs)
-    names(data_example_multi_ECs_KOs)
-    # [1] "ID"       "ORG_ID"   "ORGANISM" "KOs"      "ECs"     
-
-Run the genomes to modules query as follows:
-    
-    query_output = query_genomes_to_modules(genome_table,MODULE_ID = "M0001",splitBy='[;]',GENOME_ID_COL = 1,GENES_COL = 2)
-    # OR
-    query_output = query_genomes_to_modules(data_example_multi_ECs_KOs,MODULE_ID = "M0001",splitBy='[;]',GENOME_ID_COL = 1,GENES_COL = 4) # Use KOs
-    # OR
-    query_output = query_genomes_to_modules(data_example_multi_ECs_KOs,MODULE_ID = "M0001",splitBy='[;]',GENOME_ID_COL = 1,GENES_COL = 5) # Use ECs
-
-    modules_table = query_output$MATRIX
-    
-The output of this is a data frame where the rows are organism IDs, the columns are KEGG modules, and the entries are the module completeness fraction (proportion of complete blocks) for each module. In the examples above, there would only be one column as there was only one modules specified.
-
-## For more information visit
-
+## For more information and usage examples visit
+[KEGG databases description](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description)
 [MetQy functions - Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
+[MetQy functions - Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing)
+[MetQy functions - Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization)
+[MetQy functions - Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis)
 
