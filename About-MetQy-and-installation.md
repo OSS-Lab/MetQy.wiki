@@ -49,8 +49,11 @@ There are two ways of installing the package:
  
 ## For more information and usage examples visit
 [KEGG databases description](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description)
-[MetQy functions - Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
-[MetQy functions - Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing)
-[MetQy functions - Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization)
-[MetQy functions - Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis)
 
+[MetQy functions - Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
+
+[MetQy functions - Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing)
+
+[MetQy functions - Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization)
+
+[MetQy functions - Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis)
