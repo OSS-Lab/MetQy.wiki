@@ -15,7 +15,10 @@ Function useful to visualize the output from [_query_genomes_to_modules_](https:
 > data(data_example_moduleIDs)
 > data(data_example_genomeIDs)
 
+# Calculate the module completion fraction (mcf) for the genomes and modules contained in the data objects above.
 > OUT <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
+
+# Make a heatmap of the mcf output from query_genomes_to_modules.
 > p   <- plot_heatmap(OUT$MATRIX,Filename = "plot_heatmap.png")
 
 ```
@@ -26,11 +29,13 @@ Function useful to visualize the output from [_query_genomes_to_modules_](https:
 p <- plot_heatmap(OUT$MATRIX,ORDER_MATRIX = T,Filename = "../GitHub/MetQy/fig/plot_heatmap_ordered.png")
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="300"/>
-
+***
 # _plot_scatter_byFactors_
 
+***
 # _plot_scatter_
 
+***
 # _plot_sunburst_
 Function useful to visualize the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules).
 ```
@@ -55,5 +60,5 @@ Function useful to visualize the output from [_query_genomes_to_modules_](https:
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by_mean.png" width="300"/>
 
-
+***
 # _plot_variance_boxplot_
