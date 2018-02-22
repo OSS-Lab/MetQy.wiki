@@ -3,6 +3,7 @@
 * plot_heatmap
 * plot_scatter_byFactors
 * plot_scatter
+* plot_sunburst
 * plot_variance_boxplot
 
 # Analysis functions
