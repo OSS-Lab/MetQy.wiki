@@ -1,7 +1,7 @@
 #### _See also_
 [About MetQy and installation](https://github.com/OSS-Lab/MetQy/wiki/About-MetQy-and-installation)
 
-[[KEGG databases descriptions]](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description)
+[KEGG databases descriptions](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description)
 
 [MetQy functions - Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
 
