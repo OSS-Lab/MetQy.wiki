@@ -1,29 +1,59 @@
-
-* plot_heatmap
-
+## Visualization functions:
+ 
+* plot_heatmap  <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="80"/>
 * plot_scatter_byFactors
 * plot_scatter
-* plot_sunburst
+* plot_sunburst <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="100"/>
+* plot_variance_boxplot
 
+_See below for example code._
+***
+
+# _plot_heatmap_
+Function useful to visualize the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query).
+```
+> data(data_example_moduleIDs)
+> data(data_example_genomeIDs)
+
+> OUT <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
+> p   <- plot_heatmap(OUT$MATRIX,Filename = "plot_heatmap.png")
+
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap.png" width="300"/>
+
+```
+# Reorder rows and columns according to the dendrogram resulting from hierarchical clustering (same data). 
+p <- plot_heatmap(OUT$MATRIX,ORDER_MATRIX = T,Filename = "../GitHub/MetQy/fig/plot_heatmap_ordered.png")
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="300"/>
+
+# _plot_scatter_byFactors_
+
+# _plot_scatter_
+
+# _plot_sunburst_
+Function useful to visualize the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules).
 ```
 > library(MetQy)
 > data(data_example_sunburst)
 > data(data_example_sunburst_fill_by)
 
-# Simplest plot using count data.
-> plot_data <- plot_sunburst(sunbust_data,WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst.pdf") # WIDTH scales text size
+# Simplest plot using count data (WIDTH scales text size)
+> plot_data <- plot_sunburst(sunbust_data,WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst.png")
 ```
-![plot_sunburst.pdf](https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst.pdf)
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst.png" width="300"/>
 
 ```
 # Specify values to be used for outer ring (lowest level) and change legend name accordingly
 > plot_data <- plot_sunburst(data_example_sunburst,centerLabel = "Org A",fill_by = data_example_sunburst_fill_by,outer_text = F,legend_name = "fill_by",WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst_fill_by.pdf")
 ```
-![plot_sunburst_fill_by.pdf](https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.pdf)
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="300"/>
+
 ```
 # Also fill inner rings (levels) according to the mean values determined by fill_by.
 > plot_data <- plot_sunburst(data_example_sunburst,centerLabel = "Org A",fill_by = data_example_sunburst_fill_by,fill_by_mean = T,outer_text = F,legend_name = "fill_by",WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst_fill_by_mean.pdf")
 ```
-![plot_sunburst_fill_by_mean.pdf](https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by_mean.pdf)
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by_mean.png" width="300"/>
 
-* plot_variance_boxplot
+
+# _plot_variance_boxplot_
