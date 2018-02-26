@@ -1,10 +1,13 @@
-:toc: macro
-:toc-title:
-:toclevels: 9
-
 The _query_ family of functions allow the user to query the KEGG data structures in a systematic (and automated) way. These functions rely on built-in formatted KEGG data (downloaded in July 2017) that is not directly accessible by the user, but feature optional arguments that allow users to provide up-to-date data (by using the _parsing_ functions on KEGG FTP data) or their own data structures. Within user-provided data, advanced users can also define and evaluate custom-made KEGG-style modules. Additional query functions can be readily developed by the users, allowing expansion of MetQy.
 MetQy features five query functions for key functional analyses which are described below. 
 
+* [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query/_edit#query_genomes_to_modules)
+* [_query_modules_to_genomes_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_modules_to_genomes)
+* [_query_genes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genes_to_modules)
+* [_query_genes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genes_to_modules)
+* [_query_genes_to_genomes_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genes_to_genomes)
+
+***
 ## _query_genomes_to_modules_
 _query_genomes_to_modules_ evaluates module completeness against a gene set and calculates the mcf. The input consists of specifying KEGG module(s) to evaluate across given genome(s), which can be specified by either (1) KEGG genome identifier(s) (T number(s) or 3-4 letter code(s)), (2) organism name(s), or (3) set(s) of genes (either K or Enzyme Commission (EC) numbers). 
 In the first two cases, the built-in KEGG data are used to retrieve the gene content for the genome(s). Note that specifying the organism name may result in multiple genomes being matched and analyzed automatically. The main output of this function constitutes a matrix of the genome T number(s) (rows) and the module ID(s) matching the query (columns) containing the mcf. 
