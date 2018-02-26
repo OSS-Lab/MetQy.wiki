@@ -47,4 +47,4 @@ There are two ways of installing the package:
     library(MetQy)
     ```
  
-## For more information and usage examples visit the links below:
+## For more information and usage examples visit the links below.
