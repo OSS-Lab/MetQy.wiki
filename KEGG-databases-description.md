@@ -1,16 +1,16 @@
 MetQy relies mainly on three KEGG databases for analyzing physiological functions: KEGG orthology, module and genome. 
 
-## KEGG orthology
+# KEGG orthology
 _Modified from http://www.kegg.jp/kegg/ko.html_
 
 KEGG orthology contains information on individual genes and their functional orthologs, where individual orthologs are identified by a unique K number. 
 
-## KEGG genome 
+# KEGG genome 
 _Modified from http://www.kegg.jp/kegg/genome.html_
 
 KEGG genome is a repository of complete genomes identified by a unique T number and by a 3-4 letter code (Kanehisa 2017). These genomes are annotated for their gene content using KEGG orthology (i.e. K numbers), with 99.9% of the annotated genomes come from the RefSeq and GenBank databases. 
 
-## KEGG module
+# KEGG module
 _Modified from http://www.kegg.jp/kegg/module.html_
 
 Finally, KEGG module is an expert-curated database that groups K numbers into _modules_. 
@@ -23,7 +23,7 @@ There are four types of modules:
 
 Examples of modules are those for the TCA cycle, nitrogen assimilation or methane oxidation.
 
-### KEGG module definition
+## KEGG module definition
 Each KEGG module is defined by a logical expression of the involved KEGG orthologs. For example, the cysteine biosynthesis module ([M00021](www.genome.jp/kegg-bin/show_module?map=M00021)) has two blocks, each composed of the following genes:
 
 1. **K00640**
