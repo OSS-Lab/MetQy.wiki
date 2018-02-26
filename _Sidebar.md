@@ -6,7 +6,7 @@
 * [MetQy functions - Visualization][fun_vis]
 * [MetQy functions - Analysis][fun_analysis]
 
-[home]: https://github.com/OSS-Lab/MetQy/wiki/About-MetQy,-installation-and-examples
+[home]: https://github.com/OSS-Lab/MetQy/wiki/About-MetQy-and-installation
 [kegg]: https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description
 [fun_query]: https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query
 [fun_parse]: https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing
