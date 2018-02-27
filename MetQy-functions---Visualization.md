@@ -1,12 +1,21 @@
 ## Visualization functions:
- 
-* plot_heatmap  <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="80"/>
-* plot_scatter <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="80"/>
-* plot_scatter_byFactors
-* plot_sunburst <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="100"/>
-* plot_variance_boxplot
+<!--- 
+|  |  | 
+| ---| ---|
+| <a href="https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_heatmap">_plot_heatmap_</a> | <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="100"/> |
+|  |  | 
+| <a href="https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_scatter">_plot_scatter_</a> | <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="100"/> |
+--->
+
+* [_plot_heatmap_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_heatmap) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="80"/>
+* [_plot_scatter_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_scatter) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="80"/>
+* [_plot_scatter_byFactors_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_scatter_byFactors) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_byFactors_random.png" width="80"/>
+* [_plot_sunburst_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_sunburst) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="100"/>
+* [_plot_variance_boxplot_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization/#plot_variance_boxplot) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_variance_boxplot.png" width="80"/>
 
 _See below for example code._
+
+Note that the function [_analysis_genomes_module_output_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_genomes_module_output) processes the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules) and uses all visualization functions (except _plot_sunburst_).
 ***
 
 # _plot_heatmap_
@@ -58,6 +67,30 @@ Function useful to visualize a scatter plot made of categorical or string variab
 ***
 # _plot_scatter_byFactors_
 
+```
+> data(data_example_moduleIDs)
+> data(data_example_genomeIDs)
+# length(data_example_genomeIDs) # [1] 25
+
+# Calculate the module completion fraction (mcf) for the genomes and modules contained in the data objects above.
+> OUT         <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
+
+# GET PCA
+> pca <- prcomp(OUT$MATRIX)
+# Make boxplots of the mcf output from query_genomes_to_modules
+> this_FACTOR <- rep(LETTERS[1:5],length(data_example_genomeIDs)/5)
+> plot_output <- plot_scatter_byFactors(pca$x[,1:2],FACTOR = this_FACTOR,factor_labs = "random",Filename = "../GitHub/MetQy/fig/plot_scatter_byFactors.png")
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_byFactors_random.png" width="300"/>
+
+```
+# NAs are ommitted, so a single group can be contrasted with overall data
+this_FACTOR <- c(rep(NA,20),rep(LETTERS[1],5))
+plot_output <- plot_scatter_byFactors(pca$x[,1:2],FACTOR = this_FACTOR,factor_labs = "group_A",Filename = "../GitHub/MetQy/fig/plot_scatter_byFactors_single.png")
+
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_byFactors_single_group_A.png" width="300"/>
+
 ***
 # _plot_sunburst_
 Function useful to visualize the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules).
@@ -85,3 +118,16 @@ Function useful to visualize the output from [_query_genomes_to_modules_](https:
 
 ***
 # _plot_variance_boxplot_
+
+```
+# Retrieve example data
+> data(data_example_moduleIDs)
+> data(data_example_genomeIDs)
+
+# Calculate the module completion fraction (mcf) for the genomes and modules contained in the data objects above.
+> OUT         <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
+
+# Make boxplots of the mcf output from query_genomes_to_modules
+> p <- plot_variance_boxplot(OUT$MATRIX,xLabs_angle = F,Filename = "../GitHub/MetQy/fig/plot_variance_boxplot.png",Width = 4,Height = 2)
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_variance_boxplot.png" width="300"/>
