@@ -1,8 +1,8 @@
 ## Visualization functions:
  
 * plot_heatmap  <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="80"/>
+* plot_scatter <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="80"/>
 * plot_scatter_byFactors
-* plot_scatter
 * plot_sunburst <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="100"/>
 * plot_variance_boxplot
 
@@ -29,11 +29,34 @@ Function useful to visualize the output from [_query_genomes_to_modules_](https:
 p <- plot_heatmap(OUT$MATRIX,ORDER_MATRIX = T,Filename = "../GitHub/MetQy/fig/plot_heatmap_ordered.png")
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="300"/>
-***
-# _plot_scatter_byFactors_
 
 ***
 # _plot_scatter_
+Function useful to visualize a scatter plot made of categorical or string variables associated with numeric values. 
+```
+> plot_data_example <- data.frame("Groups"=LETTERS[1:12],
+                                "Factor"=c(rep(1,4),rep(2,4),rep(3,4)),
+                                "Value"=runif(12,-10,10),stringsAsFactors = FALSE)
+
+> p1 <- plot_scatter(plot_data_example,Filename = "../GitHub/MetQy/fig/plot_scatter.png",Width = 4,Height = 3)
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="300"/>
+
+```
+# Separate based on the "Factor" column
+> p2 <- plot_scatter(plot_data_example,colBy = 2,Filename = "../GitHub/MetQy/fig/plot_scatter_colBy.png",Width = 4,Height = 3)
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_colBy.png" width="300"/>
+
+```
+# Change plot order to be according to the numeric value
+> plot_data_example_ordered <- plot_data_example[order(plot_data_example$Value),]
+> p3 <- plot_scatter(plot_data_example_ordered,Filename = "../GitHub/MetQy/fig/plot_scatter_ordered.png",Width = 4,Height = 3)
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_ordered.png" width="300"/>
+
+***
+# _plot_scatter_byFactors_
 
 ***
 # _plot_sunburst_
