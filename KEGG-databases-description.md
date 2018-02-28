@@ -24,6 +24,8 @@ The EC (Enzyme Commission) nomenclature consists of 4 numerical positions separa
 
 The remaining positions provide more information, depending on the enzyme class. 
 
+_See http://www.enzyme-database.org/class.php to investigate the classes, subclasses and sub-subclasses._
+
 # KEGG module
 _Modified from http://www.kegg.jp/kegg/module.html_
 
