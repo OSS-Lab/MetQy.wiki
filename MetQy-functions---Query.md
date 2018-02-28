@@ -9,7 +9,7 @@ MetQy features five query functions for key functional analyses which are descri
 
 ***
 ## _query_genomes_to_modules_
-_query_genomes_to_modules_ evaluates module completeness against a gene set and calculates the mcf. The input consists of specifying KEGG module(s) to evaluate across given genome(s), which can be specified by either (1) KEGG genome identifier(s) (T number(s) or 3-4 letter code(s)), (2) organism name(s), or (3) set(s) of genes (either K or Enzyme Commission (EC) numbers). 
+_query_genomes_to_modules_ evaluates module completeness against a gene set and calculates the module completeness fraction (mcf). The input consists of specifying KEGG module(s) to evaluate across given genome(s), which can be specified by either (1) KEGG genome identifier(s) (T number(s) or 3-4 letter code(s)), (2) organism name(s), or (3) set(s) of genes (either K or Enzyme Commission (EC) numbers). 
 In the first two cases, the built-in KEGG data are used to retrieve the gene content for the genome(s). Note that specifying the organism name may result in multiple genomes being matched and analyzed automatically. The main output of this function constitutes a matrix of the genome T number(s) (rows) and the module ID(s) matching the query (columns) containing the mcf. 
 
 While the implementation of the _query_genomes_to_modules_ function is similar to KEGG mapper (a web interface tool that performs a similar task ([http://www.genome.jp/kegg/mapper.html](http://www.genome.jp/kegg/mapper.html); Kanehisa 2017)), there are several key features that are different.
