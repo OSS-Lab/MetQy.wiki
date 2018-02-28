@@ -1,6 +1,6 @@
 # MetQy - metabolic query 
 
-MetQy is a R package to ease interfacing with the Kyoto Encyclopedia of Genes and Genomes (KEGG) database to query metabolic functions of genes and genomes. As discussed in detail in the associated paper (see above), MetQy can be used to convert key parts of the data contained in the KEGG database into R data structures, and perform analyses on this data. 
+MetQy is a R package to ease interfacing with the Kyoto Encyclopedia of Genes and Genomes ([KEGG](http://www.genome.jp/kegg/)) database to query metabolic functions of genes and genomes. As discussed in detail in the associated paper (see above), MetQy can be used to convert key parts of the data contained in the KEGG database into R data structures, and perform analyses on this data. 
 
 <!--- Below we provide a simple example of how MetQy can be used to analyze a set of given genomes for the presence of a set of given metabolic capabilities (i.e. modules).--->
 
