@@ -1,18 +1,23 @@
-The _query_ family of functions allow the user to query the KEGG data structures in a systematic (and automated) way. These functions rely on built-in formatted KEGG data (downloaded in July 2017) that is not directly accessible by the user, but feature optional arguments that allow users to provide up-to-date data (by using the _parsing_ functions on KEGG FTP data) or their own data structures. Within user-provided data, advanced users can also define and evaluate custom-made KEGG-style modules. Additional query functions can be readily developed by the users, allowing expansion of MetQy.
+The _query_ family of functions allow the user to query the KEGG data structures in a systematic (and automated) way. These functions rely on built-in formatted KEGG data (downloaded in February 2018) that is not directly accessible by the user, but feature optional arguments that allow users to provide up-to-date data (by using the _parsing_ functions on KEGG FTP data) or their own data structures. Within user-provided data, advanced users can also define and evaluate custom-made KEGG-style modules. Additional query functions can be readily developed by the users, allowing expansion of MetQy.
 MetQy features five query functions for key functional analyses which are described below. 
 
-* [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query/_edit#query_genomes_to_modules)
-* [_query_modules_to_genomes_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_modules_to_genomes)
-* [_query_genes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genes_to_modules)
-* [_query_genes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genes_to_modules)
-* [_query_genes_to_genomes_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genes_to_genomes)
+* [_query_genomes_to_modules_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Query-functions/#query_genomes_to_modules)
+* [_query_modules_to_genomes_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Query-functions/#query_modules_to_genomes)
+* [_query_genes_to_modules_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Query-functions/#query_genes_to_modules)
+* [_query_genes_to_modules_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Query-functions/#query_genes_to_modules)
+* [_query_genes_to_genomes_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Query-functions/#query_genes_to_genomes)
 
 ***
 ## _query_genomes_to_modules_
 _query_genomes_to_modules_ evaluates module completeness against a gene set and calculates the module completeness fraction (mcf). The input consists of specifying KEGG module(s) to evaluate across given genome(s), which can be specified by either (1) KEGG genome identifier(s) (T number(s) or 3-4 letter code(s)), (2) organism name(s), or (3) set(s) of genes (either K or Enzyme Commission (EC) numbers). 
 In the first two cases, the built-in KEGG data are used to retrieve the gene content for the genome(s). Note that specifying the organism name may result in multiple genomes being matched and analyzed automatically. The main output of this function constitutes a matrix of the genome T number(s) (rows) and the module ID(s) matching the query (columns) containing the mcf. 
 
-While the implementation of the _query_genomes_to_modules_ function is similar to KEGG mapper (a web interface tool that performs a similar task ([http://www.genome.jp/kegg/mapper.html](http://www.genome.jp/kegg/mapper.html); Kanehisa 2017)), there are several key features that are different.
+While the implementation of the _query_genomes_to_modules_ function is similar to [KEGG mapper](http://www.genome.jp/kegg/mapper.html) (a web interface tool that performs a similar task ([Kanehisa 2017](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions#references))), there are several key features that are different.
 First, the KEGG Mapper's web interface does not allow for module-specific evaluation nor for automation of the analysis. Our implementation allows for specific KEGG modules to be evaluated, given their ID, name and/or class. 
 It also provides the capacity to determine the mcf of a module, rather than only identifying modules that are complete or that have one block missing.
 Finally, as EC numbers are widely used in systems biology, we used the KEGG orthology to translate the K number-based module definitions to EC number-based module definitions. This allows for module evaluation based on both K and EC numbers.
