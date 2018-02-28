@@ -5,9 +5,14 @@ MetQy features three analysis functions:
 
 ***
 # _analysis_genomes_module_output_
-Below are the steps carried on the [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules) output.
+This function performs a set of analyses/processes on the output of the [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions#query_genomes_to_modules) function. 
+In particular, it performs:
 
-(1) Module fraction completeness (mfc) visualization ([heatmap](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization#plot_heatmap)) of the [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules) output;
+(1) Module fraction completeness (mfc) visualization ([heatmap](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Visualization-functions#plot_heatmap
+)) of the [_query_genomes_to_modules_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions#query_genomes_to_modules
+) output;
 
 (2) variance analysis to identify complete and absent modules,
 as well as modules with zero variance (i.e. same fraction present across all modules);
@@ -16,7 +21,9 @@ as well as modules with zero variance (i.e. same fraction present across all mod
 and a plot of the cumulative variance and the first to principal components are generated.
 
 When the argument _FACTOR_ is specified, a mean distance is calculated as a proxy for inner-group spread
-(using as many dimensions as specified by the optional additional argument _nDim_, used by [_analysis_pca_mean_distance_grouping_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_pca_mean_distance_grouping)).
+(using as many dimensions as specified by the optional additional argument _nDim_, used by [_analysis_pca_mean_distance_grouping_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Analysis-functions/#analysis_pca_mean_distance_grouping
+)).
 
 When the arguments _byGenus_ and/or _bySpecies_ are set to _TRUE_, steps 1 and 2 are then be applied in a genus-based and species-based manner, respectively, when organism's names are given.
 In this instance, the average mfc for each module is used to represent the genus or
