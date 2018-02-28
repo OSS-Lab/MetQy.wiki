@@ -1,13 +1,19 @@
 #### _See also_
-[About MetQy and installation](https://github.com/OSS-Lab/MetQy/wiki/About-MetQy-and-installation)
+[About MetQy and installation][home]
 
-[KEGG databases descriptions](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description)
+[KEGG databases descriptions][kegg]
 
-[MetQy functions - Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
+[MetQy functions - Query][fun_query]
 
-[MetQy functions - Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing)
+[MetQy functions - Parsing][fun_parse]
 
-[MetQy functions - Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization)
+[MetQy functions - Visualization][fun_vis]
 
-[MetQy functions - Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis)
+[MetQy functions - Analysis][fun_analysis]
 
+[home]: https://github.com/OSS-Lab/MetQy/wiki/About-MetQy-and-installation
+[kegg]: https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description
+[fun_query]: https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions
+[fun_parse]: https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions
+[fun_vis]: https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions
+[fun_analysis]: https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Analysis-functions
