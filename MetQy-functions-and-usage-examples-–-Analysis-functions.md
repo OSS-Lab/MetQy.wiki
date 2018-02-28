@@ -1,3 +1,5 @@
+[LinkedIn](https://www.linkedin.com/in/andrea-martinez-vernon/)
+
 MetQy features three analysis functions:
 * [_analysis_genomes_module_output_](
 https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_genomes_module_output)
@@ -37,7 +39,43 @@ Otherwise, the report will be written to \code{outPath}. If \code{report_file} i
 
 ***
 # _analysis_pca_mean_distance_calculation_
+This function takes a set of coordinates from a matrix (N columns containing the coordinates and therefore N dimensions) and calculates the mean Euclidean distance between all points. 
 
+The mean distance of **p** points is calculated by the sum of the individual Euclidean distances
+divided by the total number of distances (given by **p*(p-1)/2**).
+
+```
+> library(MetQy)
+> data(data_example_moduleIDs)
+> data(data_example_genomeIDs)
+
+# Calculate the module completion fraction (mcf) for the genomes and modules contained in the data objects above.
+> OUT         <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
+
+> pca <- prcomp(OUT$MATRIX)
+ 
+> mean_dist <- analysis_pca_mean_distance_calculation(pca$x)
+# [1] 0.4805169
+```
 
 ***
 # _analysis_pca_mean_distance_grouping_
+This function calculates the mean Euclidean distances (by calling [_analysis_pca_mean_distance_calculation_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_pca_mean_distance_calculation)) for each group specified by a grouping factor.
+A plot of these distances is made using [_plot_scatter_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_scatter)
+
+```
+> library(MetQy)
+> data(data_example_moduleIDs)
+> data(data_example_genomeIDs)
+
+# Calculate the module completion fraction (mcf) for the genomes and modules contained in the data objects above.
+> OUT         <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
+
+> pca <- prcomp(OUT$MATRIX)
+
+# Group data
+> this_FACTOR <- rep(LETTERS[1:5],length(data_example_genomeIDs)/5)
+> mean_dist_output <- analysis_pca_mean_distance_grouping(pca$x,this_FACTOR,xLabs_angle = F,Width = 2, Height = 1.5,Filename = "plot_pca_scatter.png")
+```
+<img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_pca_scatter_FACTOR.png" width="300"/>
