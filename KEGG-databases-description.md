@@ -10,6 +10,20 @@ _Modified from http://www.kegg.jp/kegg/genome.html_
 
 KEGG genome is a repository of complete genomes identified by a unique T number and by a 3-4 letter code (Kanehisa 2017). These genomes are annotated for their gene content using KEGG orthology (i.e. K numbers), with 99.9% of the annotated genomes come from the RefSeq and GenBank databases. 
 
+Enzyme Commission (EC) numbers have been mapped to KEGG orthologs. Hence, KEGG genomes also have EC numbers associated with them. 
+
+#### EC numbers
+The EC (Enzyme Commission) nomenclature consists of 4 numerical positions separated by periods (e.g. "1.10.3.9" or "6.5.1.3"). The first position refers to the enzyme class and can be one of 6: 
+
+* EC **1** - Oxidoreductases	 
+* EC **2** - Transferases	 
+* EC **3** - Hydrolases	 
+* EC **4** - Lyases	 
+* EC **5** - Isomerases	 
+* EC **6** - Ligases
+
+The remaining positions provide more information, depending on the enzyme class. 
+
 # KEGG module
 _Modified from http://www.kegg.jp/kegg/module.html_
 
