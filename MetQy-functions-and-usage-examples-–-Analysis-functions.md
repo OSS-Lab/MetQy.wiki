@@ -1,7 +1,10 @@
 MetQy features three analysis functions:
-* [_analysis_genomes_module_output_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_genomes_module_output)
-* [_analysis_pca_mean_distance_calculation_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_pca_mean_distance_calculation)
-* [_analysis_pca_mean_distance_grouping_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_pca_mean_distance_grouping)
+* [_analysis_genomes_module_output_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_genomes_module_output)
+* [_analysis_pca_mean_distance_calculation_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_pca_mean_distance_calculation)
+* [_analysis_pca_mean_distance_grouping_](
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_pca_mean_distance_grouping)
 
 ***
 # _analysis_genomes_module_output_
