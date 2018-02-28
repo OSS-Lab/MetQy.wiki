@@ -2,7 +2,7 @@ The _parsing_ functions allow users with current KEGG FTP access to increase the
 
 MetQy features two generic parsing functions that deal with the two main KEGG file types: 
 * [_parseKEGG_file_](
-https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions#parseKEGG_file) - files without extension
+https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions#parsekegg_file) - files without extension
 * [_parseKEGG_file.list_](
 https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions#parsekegg_filelist) - _'.list'_ files 
 
