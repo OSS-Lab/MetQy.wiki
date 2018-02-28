@@ -1,6 +1,11 @@
 The _parsing_ functions allow users with current KEGG FTP access to increase the usability of the KEGG databases and to provide up-to-date data to the _query_ family of functions. As per KEGG's license, these data are hidden from the user and can only be accessed by MetQy functions, allowing direct usage of MetQy as downloaded. 
 
-MetQy features two generic parsing functions that deal with the two main KEGG file types: files without extension (_parseKEGG_file_) and _.list_ files (_parseKEGG_file.list_). MetQy also contains file-specific functions that use these. 
+MetQy features two generic parsing functions that deal with the two main KEGG file types: 
+* [_parseKEGG_file_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Parsing-functions/#parseKEGG_file) - files without extension
+* [_parseKEGG_file.list_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Parsing-functions/#parseKEGG_filelist) - _'.list'_ files 
+
+MetQy also contains file-specific functions that use these. 
+
 
 ***
 # _parseKEGG_file_
