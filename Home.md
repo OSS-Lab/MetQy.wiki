@@ -5,12 +5,12 @@ MetQy is a R package to ease interfacing with the Kyoto Encyclopedia of Genes an
 Browse the side bar for information about this R package! 
 
 There are pages describing the relevant KEGG databases for this package, as well as introductory info and usage for the four types of functions:
-* [Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query)
-* [Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing)
-* [Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization)
-* [Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis)
+* [Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query) the metabolic functions of genes and genomes
+* [Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing) the KEGG database file to R structures to enable its use within the R environment
+* [Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization) the output from the query functions
+* [Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis) the output from the query functions
 
-Remember to look at the [MetQy package documentation (pdf)](https://github.com/OSS-Lab/MetQy/blob/master/MetQy%20documentation.pdf) for more details and information about the functions. 
+For more detailed information on MetQy functions refer to the R documentation, both the in-built and the compiled [pdf](https://github.com/OSS-Lab/MetQy/blob/master/MetQy_1.1.0.pdf). 
 
 ### CITE US
 Please cite:
