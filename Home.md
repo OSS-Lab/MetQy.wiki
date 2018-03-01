@@ -10,7 +10,7 @@ There are pages describing the relevant KEGG databases for this package, as well
 * [Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization) the output from the query functions
 * [Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis) the output from the query functions
 
-For more detailed information on MetQy functions refer to the R documentation, both the in-built and the compiled [pdf](https://github.com/OSS-Lab/MetQy/blob/master/MetQy_1.1.0.pdf). 
+For more detailed information on MetQy functions refer to the R documentation, both the help files within the R environment and the compiled [pdf](https://github.com/OSS-Lab/MetQy/blob/master/MetQy_1.1.0.pdf). 
 
 ### CITE US
 Please cite:
