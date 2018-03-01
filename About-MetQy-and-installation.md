@@ -48,5 +48,9 @@ There are two ways of installing the package:
     install.packages('<path_to_directory>/MetQy_1.0.1.tgz',repos=NULL)  # QUICKER
     library(MetQy)
     ```
- 
+
+## Use of KEGG data
+MetQy contains in-built KEGG data (downloaded 20/02/2018) which is hidden from the user, in compliance with the KEGG FTP licence. Users with FTP access can use the [Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions) functions to process the KEGG database files and to provide up-to-date information to the  [Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions) functions.
+
+
 ## For more information and usage examples visit the links below.
