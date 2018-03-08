@@ -98,13 +98,13 @@ Function useful to visualize the output from [_query_genomes_to_modules_](https:
 
 ```
 # Specify values to be used for outer ring (lowest level) and change legend name accordingly
-> plot_data <- plot_sunburst(data_example_sunburst,centerLabel = "Org A",fill_by = data_example_sunburst_fill_by,outer_text = F,legend_name = "fill_by",WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst_fill_by.pdf")
+> plot_data <- plot_sunburst(data_example_sunburst,centerLabel = "Org A",fill_by = data_example_sunburst_fill_by, legend_name = "fill_by",WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst_fill_by.pdf")
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="300"/>
 
 ```
 # Also fill inner rings (levels) according to the mean values determined by fill_by.
-> plot_data <- plot_sunburst(data_example_sunburst,centerLabel = "Org A",fill_by = data_example_sunburst_fill_by,fill_by_mean = T,outer_text = F,legend_name = "fill_by",WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst_fill_by_mean.pdf")
+> plot_data <- plot_sunburst(data_example_sunburst,centerLabel = "Org A",fill_by = data_example_sunburst_fill_by,fill_by_mean = T, legend_name = "fill_by",WIDTH = 8,HEIGHT = 8,Filename = "plot_sunburst_fill_by_mean.pdf")
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by_mean.png" width="300"/>
 
