@@ -4,9 +4,9 @@ We will:
 
 1. [Use the query_genomes_to_modules function to](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#1-identify-potential-methanogens-and-evaluate-metabolic-processes-anaerobic-digestion-across-these-genomes) 
     
-    a) identify potential methanogens by searching for genomes whose organism name contain "methano" and to
+    1.1) identify potential methanogens by searching for genomes whose organism name contain "methano" and to
 
-    b) evaluate metabolic processes (module completeness fraction, mcf) related to anaerobic digestion 
+    1.2) evaluate metabolic processes (module completeness fraction, mcf) related to anaerobic digestion 
             (AD) across these genomes.
 2. [Visualise the mcf for the AD modules across the "methano" genomes in KEGG using a heatmap.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#2-visualise-the-mcf-for-the-user-specified-modules-across-the-methano-genomes-in-kegg-using-a-heatmap)
 3. [Investigate which are the genomes that have a low mcf based on the heatmap.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#3-investigate-which-are-the-genomes-that-have-a-low-mcf-based-on-the-heatmap)
@@ -15,17 +15,24 @@ We will:
 6. [Carry out an automated analysis and report using the analysis_genomes_module_output function to analyse 
    all the data generated in step 1) and also the data grouped by genus (given as a factor).](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#6-carry-out-an-automated-analysis)
    This function will:
-            6.1) report the total number of data sets (genomes) and modules analysed (8),
-            6.2) generate a heatmap of the mcf of all genomes and modules analysed (8),
-            6.3) generate boxplots of the mcf across all genomes for each module (8),
-            6.4) generate a scatter plot of the standard deviation of the mcf across all genomes for each 
-                 module,
-            6.5) identify any modules that have a constant (zero-variance) mcf across all genomes,
-            6.6) group the genomes by genus and make a heatmap of the mean mcf for each module and genus,
-            6.7) carry out a PCA analysis, showing the cumulative variance and a PC plot,
-            6.8) visualize the PC plot overlaying the genus grouping, and
-            6.9) measure the within-group (genus) variance, using the mean Euclidean distance as a proxy for 
-                 spread.
+
+    6.1) report the total number of data sets (genomes) and modules analysed (8),
+
+    6.2) [generate a heatmap of the mcf of all genomes and modules analysed (8),](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#2-4-mcf-heatmap-scatter-plot-and-boxplot)
+
+    6.3) [generate boxplots of the mcf across all genomes for each module (8),](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#2-4-mcf-heatmap-scatter-plot-and-boxplot)
+
+    6.4) [generate a scatter plot of the standard deviation of the mcf across all genomes for each module,](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#2-4-mcf-heatmap-scatter-plot-and-boxplot)
+
+    6.5) identify any modules that have a constant (zero-variance) mcf across all genomes,
+
+    6.6) [group the genomes by genus and make a heatmap of the mean mcf for each module and genus,](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#6-heatmaps-showing-the-mcf-and-mcf-standard-deviation-for-every-group)
+
+    6.7) [carry out a PCA analysis, showing the cumulative variance and a PC plot,](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#7-pca-cumulative-variance-and-pc-plot-of-all-the-data)
+
+    6.8) [visualize the PC plot overlaying the genus grouping, and](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#8-genus-level-pc-plot-with-overlaying-groups-and-mean-euclidean-dustance)
+
+    6.9) [measure the within-group (genus) variance, using the mean Euclidean distance as a proxy for spread.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#9-genus-level-mean-euclidean-dustance-as-a-measure-of-within-group-variance)
 
 ***
 ### 1) Identify potential methanogens and evaluate metabolic processes anaerobic digestion across these genomes.
@@ -86,6 +93,7 @@ We are first interested in evaluating the _mcf_ of organisms that have "methano"
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/heatmap.png" width= "800" />
 
+***
 ### 3) Investigate which are the genomes that have a low _mcf_ based on the heatmap
 The heatmap shows that moduel `M00567` (M00567: Methanogenesis, CO2 => methane) has a widespread "good" coverage-mcf >= 0.75 in 96% of genomes. 
 We can investigate which genomes those are, as well as get more information about the modules.
@@ -111,6 +119,7 @@ We can investigate which genomes those are, as well as get more information abou
 # T04272   marc Methanogenic archaeon ISO4-H5
 ```
 
+***
 ### 4) Find out which genes are missing for module `M00567` to be complete for genome `T04272`
 Investigate which genes are missing for `M00567` to be complete in genome `T04272` (_Methanogenic archaeon_ ISO4-H5).
 `T04272` has an _mcf_ for module `M00567` of 0.25. This means that only a quarter of the blocks needed for the module to be complete are present.
@@ -134,6 +143,7 @@ Note that `T04272` doesn't need to have _ALL_ the genes listed on the `MISSING_G
 ALL THESE: `K00200`, `K00201`, `K00202` and `K00203` 
 **AND ONE** OF THESE: `K00205`, `K11260` or `K00204`.
 
+***
 ### 5) Use a sunburst plot to visualize `T04272`'s _mcf_ for all the modules including module information.  
 We can also look more closely to `T04272`'s _mcf_ with module information  to have more of a context and potentially gain more insight. 
 
@@ -165,6 +175,7 @@ for(c in 1:ncol(AD_module_info)) AD_module_info[,c] <- gsub(" ","\n",AD_module_i
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/T04272_sunburst.png" width= "600" />
 
+***
 ### 6) Carry out an automated analysis 
 We can use the _analysis_genomes_module_output_ function to analyise all the data generated in step 1) and also the data grouped by genus (given as a factor), generating a report in the process. 
 
@@ -215,9 +226,9 @@ Refer to the [report](https://github.com/OSS-Lab/MetQy/blob/master/Example_1/rep
   #     report.tex
 
 # The files with 'genusFactor' in the name were generated from using the FACTOR argument, as we labelled the list in the definition.
- 
 ```
 
+***
 #### REPORT FIGURES RELATED TO THE STEPS OUTLINES ABOVE
 ##### 2-4) _mcf_ heatmap, scatter plot and boxplot
 Here are the `module_allOrgs.png`, `module_allOrgs_var.png` and `module_allOrgs_var_boxplot.png` figures, 
@@ -229,21 +240,25 @@ absent, present or with the same value across all the genomes analysed for a spe
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/module_allOrgs_sd.png" width= "800" /> 
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/module_allOrgs_sd_boxplot.png" width= "800" />
 
+***
 ##### 6) Heatmaps showing the _mcf_ and _mcf_ standard deviation for every group
 The figures `module_mean_genusFactor.png` and `module_sd_genusFactor.png` show the mean _mcf_ and the standard deviation (sd) for every genus (row), respectively. 
 
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/module_mean_genusFactor.png" width= "800" /> 
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/module_sd_genusFactor.png" width= "800" /> 
 
+***
 ##### 7) PCA: cumulative variance and PC plot of all the data
 We also have the PCA plots, `pca_var.png` and `pca_plot.png`, showing the cumulative variation accounted for by the principal components (PCs) and the scatter plot of the first two PCs, respectively. 
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/PCA/pca_plot.png" width= "800" /> 
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/PCA/pca_var.png" width= "800" /> 
 
+***
 ##### 8) Genus-level: PC plot with overlaying groups and mean Euclidean dustance
 File: `plot_scatter_genusFactor.png`
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/Example_1/PCA/plot_scatter_genusFactor.png" width= "800" /> 
 
+***
 ##### 9) Genus-level: mean Euclidean dustance as a measure of within-group variance
 File: `plot_mean_dist_genusFactor.png`
 
