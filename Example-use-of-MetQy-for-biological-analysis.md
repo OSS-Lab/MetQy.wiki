@@ -13,7 +13,7 @@ We will:
 4. [Use one of these genomes (T04272) and investigate which genes are missing for that module to be complete.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#4-find-out-which-genes-are-missing-for-module-m00567-to-be-complete-for-genome-t04272)
 5. [Visualize T04272's mcf for all the modules including module classes using a sunburst plot.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#5-use-a-sunburst-plot-to-visualize-t04272s-mcf-for-all-the-modules-including-module-information)
 6. [Carry out an automated analysis and report using the analysis_genomes_module_output function to analyse 
-   all the data generated in step 1) and also the data grouped by genus (given as a factor).](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/_edit#6-carry-out-an-automated-analysis)
+   all the data generated in step 1) and also the data grouped by genus (given as a factor).](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#6-carry-out-an-automated-analysis)
    This function will:
 
     6.1) report the total number of data sets (genomes) and modules analysed (8),
