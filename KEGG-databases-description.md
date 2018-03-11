@@ -47,7 +47,7 @@ Each KEGG module is defined by a logical expression of the involved KEGG ortholo
 
 _Note that the pipe_ (|) _denotes an **OR** operation. In other examples, the ampersand_ (&) _denotes an **AND** operation_
 
-The block-based definition of modules facilitates the evaluation of whether a genome contains a given module by assessing each module block. Here, we define the _module completeness fraction_ (_mcf_) for each module, which is calculated as the number of fully complete blocks divided by the total number of blocks. A genome with a complete gene set would result in a _mcf_ of 1. 
+The block-based definition of modules facilitates the evaluation of whether a genome contains a given module by assessing each module block. Here, we define the _module completeness fraction_ (**_mcf_**) for each module, which is calculated as the number of fully complete blocks divided by the total number of blocks. A genome with a complete gene set would result in a **_mcf_** of 1. 
 
 # REFERENCES
 * Kanehisa, M. et al., 2017. KEGG: new perspectives on genomes, pathways, diseases and drugs. Nucleic Acids Research, 45(D1), pp.D353–D361.
