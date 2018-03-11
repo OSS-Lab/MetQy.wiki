@@ -7,7 +7,7 @@ Browse the side bar for information about this R package!
 There are pages describing the relevant KEGG databases for this package, as well as introductory info and usage for the four types of functions:
 * [Query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query) the metabolic functions of genes and genomes
 * [Parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Parsing) the KEGG database file to R structures to enable its use within the R environment
-* [Visualization](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualization) the output from the query functions
+* [Visualisation](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Visualisation) the output from the query functions
 * [Analysis](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis) the output from the query functions
 
 For more detailed information on MetQy functions refer to the R documentation, both the help files within the R environment and the compiled [pdf](https://github.com/OSS-Lab/MetQy/blob/master/MetQy_1.1.0.pdf). 
