@@ -12,6 +12,10 @@ https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Que
 * [_query_genes_to_genomes_](
 https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Query-functions/#query_genes_to_genomes)
 
+### Use of KEGG data
+The _query_ functions use built-in KEGG data (downloaded 20/02/2018) which is hidden from the user, in compliance with the KEGG FTP licence. 
+Users with FTP access can use the [parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions) functions to process the KEGG database files and to provide up-to-date information to the  [query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions) functions.
+
 ***
 ## _query_genomes_to_modules_
 _query_genomes_to_modules_ evaluates module completeness against a gene set and calculates the module completeness fraction (mcf). The input consists of specifying KEGG module(s) to evaluate across given genome(s), which can be specified by either (1) KEGG genome identifier(s) (T number(s) or 3-4 letter code(s)), (2) organism name(s), or (3) set(s) of genes (either K or Enzyme Commission (EC) numbers). 
