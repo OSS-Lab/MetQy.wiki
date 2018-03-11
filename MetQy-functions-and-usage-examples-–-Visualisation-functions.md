@@ -1,9 +1,11 @@
-## Visualization functions:
-* [_plot_heatmap_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_heatmap) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="80"/>
-* [_plot_scatter_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_scatter) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="80"/>
-* [_plot_scatter_byFactors_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_scatter_byFactors) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_byFactors_random.png" width="80"/>
-* [_plot_sunburst_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_sunburst) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="100"/>
-* [_plot_variance_boxplot_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_variance_boxplot) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_variance_boxplot.png" width="80"/>
+The visualisation family of functions is designed to facilitate the analysis primarily of the output of the _query_genomes_to_modules_ function, which generates a matrix of [_mcf_](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description/_edit#kegg-module-definition) values for the genomes and modules analysed. 
+
+MetQy features five visualisation functions:
+* [_plot_heatmap_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualisation-functions#plot_heatmap) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap_ordered.png" width="80"/>
+* [_plot_scatter_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualisation-functions#plot_scatter) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter.png" width="80"/>
+* [_plot_scatter_byFactors_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualisation-functions#plot_scatter_byFactors) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_scatter_byFactors_random.png" width="80"/>
+* [_plot_sunburst_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualisation-functions#plot_sunburst) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_sunburst_fill_by.png" width="100"/>
+* [_plot_variance_boxplot_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualisation-functions#plot_variance_boxplot) <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_variance_boxplot.png" width="80"/>
 
 _See below for example code._
 
