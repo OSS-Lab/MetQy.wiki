@@ -12,7 +12,7 @@ We will:
 3. [Investigate which are the genomes that have a low mcf based on the heatmap.](
 https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#3-investigate-which-are-the-genomes-that-have-a-low-mcf-based-on-the-heatmap)
 4. [Use one of these genomes (T04272) and investigate which genes are missing for that module to be complete.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#4-find-out-which-genes-are-missing-for-module-m00567-to-be-complete-for-genome-t04272)
-5. [Visualize T04272's mcf for all the modules including module classes using a sunburst plot.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#5-use-a-sunburst-plot-to-visualize-t04272s-mcf-for-all-the-modules-including-module-information)
+5. [Visualise T04272's mcf for all the modules including module classes using a sunburst plot.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#5-use-a-sunburst-plot-to-visualise-t04272s-mcf-for-all-the-modules-including-module-information)
 6. [Carry out an automated analysis and report using the analysis_genomes_module_output function to analyse 
    all the data generated in step 1) and also the data grouped by genus (given as a factor).](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#6-carry-out-an-automated-analysis)
    This function will:
@@ -34,7 +34,7 @@ https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analys
     6.7) [carry out a PCA analysis, showing the cumulative variance and a PC plot,](
 https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#7-pca-cumulative-variance-and-pc-plot-of-all-the-data)
 
-    6.8) [visualize the PC plot overlaying the genus grouping, and](
+    6.8) [visualise the PC plot overlaying the genus grouping, and](
 https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#8-genus-level-pc-plot-with-overlaying-groups-and-mean-euclidean-dustance)
 
     6.9) [measure the within-group (genus) variance, using the mean Euclidean distance as a proxy for spread.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#9-genus-level-mean-euclidean-dustance-as-a-measure-of-within-group-variance)
@@ -149,7 +149,7 @@ ALL THESE: `K00200`, `K00201`, `K00202` and `K00203`
 **AND ONE** OF THESE: `K00205`, `K11260` or `K00204`.
 
 ***
-### 5) Use a sunburst plot to visualize `T04272`'s _mcf_ for all the modules including module information.  
+### 5) Use a sunburst plot to visualise `T04272`'s _mcf_ for all the modules including module information.  
 We can also look more closely to `T04272`'s _mcf_ with module information  to have more of a context and potentially gain more insight. 
 
 ```
@@ -200,7 +200,7 @@ In summary, the report will:
     5) identify any modules that have a constant (zero-variance) mcf across all genomes,
     6) group the genomes by genus and make a heatmap of the mean mcf for each module and genus,
     7) carry out a PCA analysis, showing the cumulative variance and a PC plot,
-    8) visualize the PC plot overlaying the genus grouping, and
+    8) visualise the PC plot overlaying the genus grouping, and
     9) measure the within-group (genus) variance, using the mean Euclidean distance as a proxy for spread.
     
 The figures included in the report are shown below by section. 
