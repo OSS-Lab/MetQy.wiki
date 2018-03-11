@@ -1,4 +1,4 @@
-The analysis family of functions is designed to facilitate the analysis primarily of the output of the _query_genomes_to_modules_ function, which generates a matrix of [_mcf_](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description/_edit#kegg-module-definition) values for the genomes and modules analysed. 
+The analysis family of functions is designed to facilitate the analysis primarily of the output of the _query_genomes_to_modules_ function, which generates a matrix of [_mcf_](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description/#kegg-module-definition) values for the genomes and modules analysed. 
 
 MetQy features three analysis functions:
 * [_analysis_pca_mean_distance_calculation_](
