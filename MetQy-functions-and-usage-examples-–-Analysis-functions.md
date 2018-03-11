@@ -1,5 +1,3 @@
-[LinkedIn](https://www.linkedin.com/in/andrea-martinez-vernon/)
-
 MetQy features three analysis functions:
 * [_analysis_genomes_module_output_](
 https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_genomes_module_output)
