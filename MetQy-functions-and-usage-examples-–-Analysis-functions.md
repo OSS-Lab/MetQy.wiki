@@ -1,4 +1,4 @@
-The analysis family of functions are designed to facilitate the analysis primarily of the output of the query_genomes_to_modules function, which generates a matrix of mcf values for the genomes and modules analysed. 
+The analysis family of functions is designed to facilitate the analysis primarily of the output of the _query_genomes_to_modules_ function, which generates a matrix of [_mcf_](https://github.com/OSS-Lab/MetQy/wiki/KEGG-databases-description/_edit#kegg-module-definition) values for the genomes and modules analysed. 
 
 MetQy features three analysis functions:
 * [_analysis_pca_mean_distance_calculation_](
@@ -33,7 +33,7 @@ divided by the total number of distances (given by **p*(p-1)/2**).
 # _analysis_pca_mean_distance_grouping_
 This function calculates the mean Euclidean distances (by calling [_analysis_pca_mean_distance_calculation_](
 https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-–-Analysis-functions/#analysis_pca_mean_distance_calculation)) for each group specified by a grouping factor.
-A plot of these distances is made using [_plot_scatter_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualization-functions#plot_scatter)
+A plot of these distances is made using [_plot_scatter_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Visualisation-functions#plot_scatter)
 
 ```
 > library(MetQy)
@@ -64,7 +64,7 @@ This function will:
     5) identify any modules that have a constant (zero-variance) mcf across all genomes,
     6) group the genomes by genus and make a heatmap of the mean mcf for each module and genus,
     7) carry out a PCA analysis, showing the cumulative variance and a PC plot,
-    8) visualize the PC plot overlaying the genus grouping, and
+    8) visualise the PC plot overlaying the genus grouping, and
     9) measure the within-group (genus) variance, using the mean Euclidean distance as a proxy for spread.
 
 See the [worked out biological example](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis) (specifically [part 6)](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#6-carry-out-an-automated-analysis) ) and the [report](https://github.com/OSS-Lab/MetQy/blob/master/Example_1/report.pdf) generated in this section. 
