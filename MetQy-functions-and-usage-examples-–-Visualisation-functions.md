@@ -9,11 +9,11 @@ MetQy features five visualisation functions:
 
 _See below for example code._
 
-Note that the function [_analysis_genomes_module_output_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_genomes_module_output) processes the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules) and uses all visualization functions (except _plot_sunburst_).
+Note that the function [_analysis_genomes_module_output_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Analysis/#analysis_genomes_module_output) processes the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules) and uses all visualisation functions (except _plot_sunburst_).
 ***
 
 # _plot_heatmap_
-Function useful to visualize the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query).
+Function useful to visualise the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query).
 ```
 > data(data_example_moduleIDs)
 > data(data_example_genomeIDs)
@@ -35,7 +35,7 @@ p <- plot_heatmap(OUT$MATRIX,ORDER_MATRIX = T,Filename = "plot_heatmap_ordered.p
 
 ***
 # _plot_scatter_
-Function useful to visualize a scatter plot made of categorical or string variables associated with numeric values. 
+Function useful to visualise a scatter plot made of categorical or string variables associated with numeric values. 
 ```
 > plot_data_example <- data.frame("Groups"=LETTERS[1:12],
                                 "Factor"=c(rep(1,4),rep(2,4),rep(3,4)),
@@ -87,7 +87,7 @@ plot_output <- plot_scatter_byFactors(pca$x[,1:2],FACTOR = this_FACTOR,factor_la
 
 ***
 # _plot_sunburst_
-Function useful to visualize the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules).
+Function useful to visualise the output from [_query_genomes_to_modules_](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions---Query#query_genomes_to_modules).
 ```
 > library(MetQy)
 > data(data_example_sunburst)
