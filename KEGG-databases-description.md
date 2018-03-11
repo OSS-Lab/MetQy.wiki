@@ -1,4 +1,8 @@
-MetQy relies mainly on three KEGG databases for analysing physiological functions: KEGG orthology, enzyme, module and genome. 
+MetQy relies mainly on three KEGG databases for analysing physiological functions: KEGG orthology, enzyme, module and genome. See below for brief descriptions. 
+
+## Use of KEGG data
+MetQy contains in-built KEGG data (downloaded 20/02/2018) which is hidden from the user, in compliance with the KEGG FTP licence. Users with FTP access can use the [parsing](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Parsing-functions) functions to process the KEGG database files and to provide up-to-date information to the  [query](https://github.com/OSS-Lab/MetQy/wiki/MetQy-functions-and-usage-examples-%E2%80%93-Query-functions) functions.
+
 
 # KEGG orthology
 _Modified from http://www.kegg.jp/kegg/ko.html_
