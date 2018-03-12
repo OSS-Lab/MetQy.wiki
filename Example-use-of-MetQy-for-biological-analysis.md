@@ -2,7 +2,8 @@ We will walk through some of the MetQy functions in the context of few a biologi
 
 We will:
 
-1. [Use the query_genomes_to_modules function to](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#1-identify-potential-methanogens-and-evaluate-metabolic-processes-anaerobic-digestion-across-these-genomes) 
+1. [Use the query_genomes_to_modules function to](
+https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis/#1-identify-potential-methanogens-and-evaluate-their-genomes-for-select-metabolic-processes-loosely-relating-to-anaerobic-digestion) 
     
     1.1) identify potential methanogens by searching for genomes whose organism name contain "methano", and to
 
@@ -39,7 +40,7 @@ https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analys
     6.9) [measure the within-group (genus) variance, using the mean Euclidean distance using the principal components resulting from the _mcf_ matrix of all modules as a proxy for spread.](https://github.com/OSS-Lab/MetQy/wiki/Example-use-of-MetQy-for-biological-analysis#9-genus-level-mean-euclidean-dustance-as-a-measure-of-within-group-variance)
 
 ***
-### 1) Identify potential methanogens and evaluate metabolic processes anaerobic digestion across these genomes.
+### 1) Identify potential methanogens and evaluate their genomes for select metabolic processes loosely relating to anaerobic digestion.
 We are first interested in evaluating the _mcf_ of organisms that have "methano" in the name across loosely AD-related modules, which have been "hand-picked".
 
 ```
