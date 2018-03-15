@@ -24,20 +24,20 @@ There are two ways of installing the package:
     # install.packages("devtools") # Uncomment if not previously installed 
     
     # Install MetQy - required dependent packages are installed automatically
-    devtools::install_github('OSS-Lab/MetQy',subdir = 'MetQy_1.0.1',dependencies = TRUE) # 
+    devtools::install_github('OSS-Lab/MetQy',subdir = 'MetQy_1.1.0',dependencies = TRUE) # 
     ```
     
-2. Download 'MetQy_1.0.1.tar.gz' and run the following commands within the R environment:
+2. Download 'MetQy_1.1.0.tar.gz' and run the following commands within the R environment:
     ```
     # Manually install dependent packages - remove any that is already installed. Installing will replace local library.
     install.packages(c("dplyr","ggplot2","gsubfn","reshape2","xtable"))
     
     # Install MetQy
-    install.packages('<path_to_directory>/MetQy_1.0.1.tar.gz',repos=NULL)
+    install.packages('<path_to_directory>/MetQy_1.1.0.tar.gz',repos=NULL)
     library(MetQy)
     ```
 
-3. Download 'MetQy_1.0.1.tgz' and run the following commands within the R environment:
+3. Download 'MetQy_1.1.0.tgz' and run the following commands within the R environment:
     ```
     ## Note that this option might only be compatible with OS X. 
     
@@ -45,7 +45,7 @@ There are two ways of installing the package:
     install.packages(c("dplyr","ggplot2","gsubfn","reshape2","xtable"))
     
     # Install MetQy
-    install.packages('<path_to_directory>/MetQy_1.0.1.tgz',repos=NULL)  # QUICKER
+    install.packages('<path_to_directory>/MetQy_1.1.0.tgz',repos=NULL)  # QUICKER
     library(MetQy)
     ```
 
