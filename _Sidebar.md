@@ -3,8 +3,8 @@
 * [KEGG databases descriptions][kegg]
 * [MetQy functions - Query][fun_query]
 * [MetQy functions - Parsing][fun_parse]
-* [MetQy functions - Visualisation][fun_vis]
 * [MetQy functions - Analysis][fun_analysis]
+* [MetQy functions - Visualisation][fun_vis]
 * [MetQy example - biological analysis][bio_eg]
 
 [home]: https://github.com/OSS-Lab/MetQy/wiki/About-MetQy-and-installation
