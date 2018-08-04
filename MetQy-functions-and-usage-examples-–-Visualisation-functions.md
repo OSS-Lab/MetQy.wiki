@@ -22,8 +22,7 @@ Function useful to visualise the output from [_query_genomes_to_modules_](https:
 > OUT <- query_genomes_to_modules(data_example_genomeIDs,MODULE_ID = data_example_moduleIDs)
 
 # Make a heatmap of the mcf output from query_genomes_to_modules.
-> p   <- plot_heatmap(OUT$MATRIX,Filename = "plot_heatmap.png")
-
+> p <- plot_heatmap(OUT$MATRIX,ORDER_MATRIX = F,Filename = "plot_heatmap.png")
 ```
 <img src="https://github.com/OSS-Lab/MetQy/blob/master/fig/plot_heatmap.png" width="500"/>
 
