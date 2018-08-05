@@ -77,10 +77,14 @@ T00005 1.0000000      1 1.0000000 1.0000000      1
      ID  ORG_ID  ORGANISM                        KOs                                 ECs
  T09999     aaa         A   K00013;K00014;K00018;...     1.1.1.1;1.1.1.100;1.1.1.130;...
 
-> OUT        <- query_genomes_to_modules(data_example_multi_ECs_KOs,GENOME_ID_COL = "ID",GENES_COL = "KOs",MODULE_ID
+> OUT        <- query_genomes_to_modules(data_example_multi_ECs_KOs,GENOME_ID_COL = "ID",GENES_COL = "KOs",
+	                                         MODULE__ID = paste("M0000",1:5,sep=""),
+	                                         META__OUT = T,ADD__OUT = T)
 
 ## Using EC numbers (less accurate, because KEGG modules are defined in terms of KEGG orthologs)
-OUT        <- query_genomes_to_modules(data_example_multi_ECs_KOs,GENOME_ID_COL = "ID",GENES_COL = "ECs",MODULE_ID
+> OUT        <- query_genomes_to_modules(data_example_multi_ECs_KOs,GENOME_ID_COL = "ID",GENES_COL = "ECs",
+	                                         MODULE__ID = paste("M0000",1:5,sep=""),
+	                                         META__OUT = T,ADD__OUT = T)
 ```
 
 ## _query_modules_to_genomes_
